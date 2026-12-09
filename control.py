@@ -7,14 +7,14 @@ measure by seconds not lliters, keep everything variable. (how long a pump setti
 from pathlib import Path
 #-----------------------------------------
 # use bcm numbers not physical pin positon 1-40. (ex- GPI017)
-#leave as none until wiring is done. any required pin is still none so i dont drive a pin by accident.
+# leave as none until wiring is done. any required pin is still none so i dont drive a pin by accident.
 #-----------------------------------------
 
 
 pump_relay_pin = None #output to the relay module
 checkpoint_pin = None #checkpoint float (dry contact)
 target_pin = None #spare dry contact on relay CR-T from the safety panel. 
-start_pin = None #spare dry contact fromthe panel start button if we get one
+start_pin = None #spare dry contact from the panel start button if we get one
 
 #-----------------------------------------
 
